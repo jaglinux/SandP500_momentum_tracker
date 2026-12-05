@@ -1,6 +1,148 @@
 # S&P 500 Momentum Tracker - AI Analysis
 
 ---
+## Snapshot: 2026-12-04 | Generated: 2026-12-05 00:17 UTC
+
+### 🚀 AI Momentum Analysis
+
+## 🚀 TOP MOMENTUM PICKS
+
+
+1. **PANW** ($466.61) - 1Y: +138.46%, 1W: +27.22%, Vol spike: +9371791.00% - Palo Alto Networks shows exceptional momentum with a strong 138.46% gain over the past year and a robust weekly increase of 27.22%. The volume spike indicates significant institutional interest, confirming the upward trend.
+
+2. **TRGP** ($312.09) - 1Y: +76.63%, 1W: +11.24%, Vol spike: +1366775.00% - Targa Resources has demonstrated solid momentum with a 76.63% increase in the last year and a positive weekly trend of 11.24%. The volume spike further supports the bullish outlook.
+
+3. **HST** ($25.80) - 1Y: +62.30%, 1W: +2.91%, Vol spike: +6497241.00% - Host Hotels & Resorts has a strong yearly gain of 62.30% and a positive weekly change of 2.91%. The significant volume spike indicates strong buying interest, reinforcing its momentum.
+
+4. **MSI** ($566.97) - 1Y: +54.39%, 1W: +4.06%, Vol spike: +1077489.00% - Motorola Solutions shows a solid yearly gain of 54.39% with a positive weekly trend of 4.06%. The volume spike suggests institutional buying, supporting its upward momentum.
+
+5. **BBY** ($105.61) - 1Y: +50.20%, 1W: +1.37%, Vol spike: +2770609.00% - Best Buy has achieved a 50.20% increase over the past year, with a slight weekly gain of 1.37%. The volume spike indicates interest, although it is on the lower end of the momentum spectrum.
+
+## 📈 BREAKOUT WATCH
+
+
+- **IDXX** ($721.02) - 1Y: +0.49%, 1W: +0.25%, Vol spike: +396277.00% - IDEXX Laboratories is showing early signs of momentum with only 1 hit but a significant volume spike. However, the low % 1Y indicates it may not yet be a strong momentum play.
+
+## 🤖 TECH MOMENTUM
+
+
+- No qualifying tech stocks with % 1Y > 70% and positive weekly trend were found in the provided data.
+
+## ⚠️ RANGE-BOUND / CAUTION
+
+
+- **DGX** ($270.37) - 1Y: +49.27%, 1W: +2.69%, Hits: 30 - Despite a positive weekly trend, Quest Diagnostics has a low yearly gain of 49.27% with a high number of hits, indicating it may be range-bound.
+- **LH** ($381.83) - 1Y: +47.39%, 1W: +3.08%, Hits: 21 - Labcorp Holdings shows a similar pattern with a low yearly gain and high hits, suggesting resistance rather than momentum.
+- **AMGN** ($485.35) - 1Y: +46.44%, 1W: +2.38%, Hits: 17 - Amgen also falls into the range-bound category with a high number of hits and a low yearly gain.
+- **CSX** ($52.36) - 1Y: +46.44%, 1W: +2.19%, Hits: 4 - CSX Corporation has a low yearly gain and is hitting resistance levels, indicating it may not be a strong momentum candidate.
+- **MO** ($79.28) - 1Y: +45.08%, 1W: +3.11%, Hits: 8 - Altria Group shows a similar trend with a low yearly gain and multiple hits, suggesting it is range-bound.
+
+### 📊 Stocks at Highs (Full Momentum Data)
+
+**Total: 51 stocks** | 🏆 At ATH: 39 | 🔥 At 52W High only: 12
+
+> **Columns**: **At high today** = in today's at-52W/ATH set; **False** = still shown (history + ranked by % 1Y / market cap / hits). | Hits = cumulative high hits | % 1D/1W/1Y = price changes | Vol % 1D = volume vs prior day
+
+|   # | Ticker   | Name                            | At high today   |   Price |   Market Cap (B) |   Hits | Last Hit   | 2nd Last   |   % 1D |   % 1W |   % 1Y |         Vol |   Vol % 1D |   % From 52W High |   % From ATH |
+|-----|----------|---------------------------------|-----------------|---------|------------------|--------|------------|------------|--------|--------|--------|-------------|------------|-------------------|--------------|
+|   1 | PANW     | Palo Alto Networks, Inc.        | True            |  466.61 |           383.09 |      7 | 2026-12-04 | 2026-10-06 |   1.02 |  27.22 | 138.46 |  9371791.00 |     -53.27 |             -1.62 |        -1.62 |
+|   2 | TRGP     | Targa Resources, Inc.           | True            |  312.09 |            66.93 |      7 | 2026-12-04 | 2026-10-30 |   2.97 |  11.24 |  76.63 |  1366775.00 |      11.08 |             -1.42 |        -1.42 |
+|   3 | HST      | Host Hotels & Resorts, Inc.     | True            |   25.80 |            17.92 |     12 | 2026-12-04 | 2026-11-16 |   0.55 |   2.91 |  62.30 |  6497241.00 |     -17.41 |             -1.49 |        -1.49 |
+|   4 | MSI      | Motorola Solutions, Inc.        | True            |  566.97 |            93.74 |     16 | 2026-12-04 | 2026-12-03 |   0.23 |   4.06 |  54.39 |  1077489.00 |      32.61 |             -1.31 |        -1.31 |
+|   5 | BBY      | Best Buy Co., Inc.              | True            |  105.61 |            22.04 |     13 | 2026-12-04 | 2026-11-11 |   1.13 |   1.37 |  50.20 |  2770609.00 |      23.47 |             -1.23 |        -6.04 |
+|   6 | DGX      | Quest Diagnostics Incorporated  | True            |  270.37 |            29.75 |     30 | 2026-12-04 | 2026-12-02 |   2.20 |   2.69 |  49.27 |   915673.00 |     -36.35 |             -0.37 |        -0.37 |
+|   7 | LH       | Labcorp Holdings Inc.           | True            |  381.83 |            31.00 |     21 | 2026-12-04 | 2026-12-03 |   1.40 |   3.08 |  47.39 |   477318.00 |     -18.57 |             -0.95 |        -0.95 |
+|   8 | AMGN     | Amgen Inc.                      | True            |  485.35 |           262.53 |     17 | 2026-12-04 | 2026-12-03 |   1.64 |   2.38 |  46.44 |  2290851.00 |      38.76 |             -0.65 |        -0.65 |
+|   9 | CSX      | CSX Corporation                 | True            |   52.36 |            96.52 |      4 | 2026-12-04 | 2026-12-03 |  -0.61 |   2.19 |  46.44 |  7728638.00 |     -20.62 |             -1.78 |        -1.78 |
+|  10 | MO       | Altria Group, Inc.              | True            |   79.28 |           131.88 |      8 | 2026-12-04 | 2026-11-16 |   2.79 |   3.11 |  45.08 |  8180366.00 |      56.57 |             -0.86 |        -0.86 |
+|  11 | NDSN     | Nordson Corporation             | True            |  336.23 |            18.73 |      8 | 2026-12-04 | 2026-12-03 |  -0.70 |   3.72 |  42.79 |   277590.00 |     -13.39 |             -1.31 |        -1.31 |
+|  12 | DRI      | Darden Restaurants, Inc.        | True            |  243.13 |            27.51 |     13 | 2026-12-04 | 2026-12-03 |  -0.35 |  -0.05 |  42.32 |  1039116.00 |      36.30 |             -1.48 |        -1.48 |
+|  13 | SJM      | The J.M. Smucker Company        | True            |  136.16 |            14.56 |      6 | 2026-12-04 | 2026-11-20 |   2.70 |   7.33 |  42.11 |  1482058.00 |       0.87 |             -1.80 |        -3.40 |
+|  14 | REGN     | Regeneron Pharmaceuticals, Inc. | True            | 1018.84 |           105.40 |     11 | 2026-12-04 | 2026-12-03 |   1.74 |   2.69 |  41.65 |   962046.00 |      53.02 |             -0.38 |       -15.00 |
+|  15 | MAS      | Masco Corporation               | True            |   87.93 |            16.95 |     11 | 2026-12-04 | 2026-12-03 |   1.06 |   0.80 |  38.91 |  1818523.00 |       0.51 |             -0.65 |        -0.65 |
+|  16 | EXPD     | Expeditors International of Was | True            |  206.97 |            26.72 |     32 | 2026-12-04 | 2026-12-03 |  -0.47 |   4.19 |  38.79 |   715440.00 |     -34.15 |             -1.15 |        -1.15 |
+|  17 | OMC      | Omnicom Group Inc.              | True            |   93.47 |            25.50 |     17 | 2026-12-04 | 2026-12-03 |   1.30 |   1.34 |  38.73 |  2454394.00 |     103.23 |             -1.77 |        -5.78 |
+|  18 | CHD      | Church & Dwight Company, Inc.   | True            |  114.27 |            26.97 |     14 | 2026-12-04 | 2026-12-03 |   0.70 |   1.47 |  37.78 |  1882098.00 |     -26.20 |             -1.03 |        -1.03 |
+|  19 | VRSN     | VeriSign, Inc.                  | True            |  337.42 |            30.27 |     17 | 2026-12-04 | 2026-12-02 |   3.32 |   5.38 |  37.33 |  1189952.00 |      45.06 |             -1.88 |        -1.88 |
+|  20 | LYV      | Live Nation Entertainment, Inc. | True            |  191.65 |            45.17 |      4 | 2026-12-04 | 2026-12-03 |   1.19 |   5.08 |  37.21 |  1686060.00 |     -14.11 |             -0.66 |        -0.66 |
+|  21 | DD       | DuPont de Nemours, Inc.         | True            |  160.72 |            21.30 |      8 | 2026-12-04 | 2026-12-03 |   0.28 |   2.58 |  36.73 |  1021233.00 |     -13.01 |             -1.15 |        -1.15 |
+|  22 | UPS      | United Parcel Service, Inc.     | True            |  119.10 |           101.41 |      5 | 2026-12-04 | 2026-12-03 |  -0.03 |   5.74 |  33.60 |  4681145.00 |      -5.54 |             -1.81 |       -34.82 |
+|  23 | SPG      | Simon Property Group, Inc.      | True            |  232.59 |            88.04 |     10 | 2026-12-04 | 2026-11-30 |   0.89 |  -1.14 |  32.75 |   888355.00 |     -24.82 |             -1.97 |        -1.97 |
+|  24 | ED       | Consolidated Edison, Inc.       | True            |  121.69 |            45.17 |     17 | 2026-12-04 | 2026-12-03 |   1.08 |   1.26 |  30.56 |  1663143.00 |     -24.19 |             -0.67 |        -0.67 |
+|  25 | CB       | Chubb Limited                   | True            |  377.29 |           144.15 |     14 | 2026-12-04 | 2026-12-02 |   0.91 |  -0.98 |  29.22 |  1744795.00 |      38.09 |             -1.81 |        -1.81 |
+|  26 | EXR      | Extra Space Storage Inc         | True            |  161.63 |            35.26 |      9 | 2026-12-04 | 2026-12-03 |   0.62 |  -0.09 |  29.12 |   731195.00 |     -27.21 |             -0.95 |       -13.84 |
+|  27 | FTV      | Fortive Corporation             | True            |   68.43 |            20.37 |     13 | 2026-12-04 | 2026-12-03 |   0.63 |   3.63 |  28.75 |  2770966.00 |      37.93 |             -0.65 |        -0.65 |
+|  28 | COST     | Costco Wholesale Corporation    | True            | 1105.04 |           489.68 |     12 | 2026-12-04 | 2026-12-03 |   0.89 |   0.66 |  27.56 |  2293318.00 |      14.06 |             -1.19 |        -1.19 |
+|  29 | ADP      | Automatic Data Processing, Inc. | True            |  320.06 |           126.35 |     21 | 2026-12-04 | 2026-12-03 |   1.54 |   0.20 |  26.97 |  1777094.00 |      25.29 |             -1.35 |        -1.35 |
+|  30 | WELL     | Welltower Inc.                  | True            |  254.11 |           186.42 |      3 | 2026-12-04 | 2026-12-03 |   1.34 |   1.77 |  26.42 |  2206298.00 |      -9.06 |             -0.35 |        -0.35 |
+|  31 | EW       | Edwards Lifesciences Corporatio | True            |  107.67 |            61.91 |     14 | 2026-12-04 | 2026-11-27 |   2.58 |   1.58 |  25.52 |  5421800.00 |      57.78 |             -1.17 |       -18.26 |
+|  32 | AWK      | American Water Works Company, I | True            |  157.04 |            31.27 |     24 | 2026-12-04 | 2026-12-03 |   1.13 |   2.13 |  25.08 |  1605750.00 |       9.25 |             -1.01 |        -7.54 |
+|  33 | DIS      | Walt Disney Company (The)       | True            |  130.03 |           222.10 |     17 | 2026-12-04 | 2026-12-03 |   0.06 |   2.19 |  25.07 |  9134822.00 |     -25.62 |             -1.22 |       -33.94 |
+|  34 | PG       | Procter & Gamble Company (The)  | True            |  175.88 |           407.65 |     19 | 2026-12-04 | 2026-12-03 |   0.42 |   1.75 |  24.51 |  7549691.00 |     -30.32 |             -1.32 |        -1.32 |
+|  35 | EVRG     | Evergy, Inc.                    | True            |   88.15 |            20.67 |     15 | 2026-12-04 | 2026-12-03 |  -0.12 |   0.58 |  23.49 |  2132593.00 |      37.60 |             -1.01 |        -1.01 |
+|  36 | WAT      | Waters Corporation              | True            |  486.44 |            95.60 |     21 | 2026-12-04 | 2026-12-03 |   0.47 |   5.55 |  22.72 |   886979.00 |      -5.48 |             -1.16 |        -1.16 |
+|  37 | GEN      | Gen Digital Inc.                | True            |   32.27 |            19.15 |      9 | 2026-12-04 | 2026-12-03 |   3.03 |   5.91 |  21.56 |  8163333.00 |      -6.39 |             -0.59 |        -0.59 |
+|  38 | CME      | CME Group Inc.                  | True            |  319.43 |           114.33 |      8 | 2026-12-04 | 2026-12-02 |   0.74 |   2.02 |  21.46 |  1167403.00 |     -26.31 |             -1.50 |        -1.50 |
+|  39 | ALLE     | Allegion plc                    | True            |  192.37 |            16.22 |     15 | 2026-12-04 | 2026-12-03 |  -0.19 |   0.31 |  20.97 |   948791.00 |      -6.27 |             -1.61 |        -1.61 |
+|  40 | AJG      | Arthur J. Gallagher & Co.       | True            |  290.77 |            74.56 |      8 | 2026-12-04 | 2026-11-30 |   1.06 |  -0.59 |  19.88 |  1145217.00 |       1.88 |             -1.77 |       -15.89 |
+|  41 | ECL      | Ecolab Inc.                     | True            |  313.33 |            87.88 |      6 | 2026-12-04 | 2026-11-04 |   0.33 |   0.53 |  19.79 |  1057005.00 |      23.37 |             -1.76 |        -1.76 |
+|  42 | YUM      | Yum! Brands, Inc.               | True            |  168.60 |            45.23 |      8 | 2026-12-04 | 2026-12-03 |   1.00 |   0.98 |  17.81 |  1610294.00 |      34.30 |             -0.96 |        -0.96 |
+|  43 | VLTO     | Veralto Corp                    | True            |  120.33 |            29.26 |     22 | 2026-12-04 | 2026-12-03 |   0.49 |   0.22 |  17.61 |  1539296.00 |      37.55 |             -1.37 |        -1.37 |
+|  44 | WEC      | WEC Energy Group, Inc.          | True            |  119.32 |            39.26 |     15 | 2026-12-04 | 2026-12-03 |  -0.01 |   0.20 |  16.12 |  2084716.00 |       3.51 |             -1.79 |        -1.79 |
+|  45 | DUK      | Duke Energy Corporation (Holdin | True            |  132.17 |           103.05 |     14 | 2026-12-04 | 2026-12-03 |   0.62 |   0.20 |  15.95 |  3770188.00 |     -17.02 |             -0.53 |        -0.53 |
+|  46 | SO       | Southern Company (The)          | True            |   95.82 |           111.56 |      3 | 2026-12-04 | 2026-12-03 |  -0.34 |   0.82 |  13.34 |  6024155.00 |       6.77 |             -1.87 |        -1.87 |
+|  47 | WTW      | Willis Towers Watson Public Lim | True            |  355.61 |            32.79 |      7 | 2026-12-04 | 2026-12-03 |   0.67 |  -1.18 |  12.59 |   431105.00 |      -3.17 |             -1.72 |        -1.72 |
+|  48 | PTC      | PTC Inc.                        | True            |  196.50 |            21.42 |     22 | 2026-12-04 | 2026-12-03 |  -0.05 |  -0.18 |  10.08 |  1033444.00 |     -14.20 |             -0.29 |       -10.56 |
+|  49 | XEL      | Xcel Energy Inc.                | True            |   81.76 |            52.48 |     10 | 2026-12-04 | 2026-12-03 |  -0.79 |   0.36 |   8.40 |  9767183.00 |      40.48 |             -1.45 |        -1.45 |
+|  50 | IDXX     | IDEXX Laboratories, Inc.        | True            |  721.02 |            56.81 |      1 | 2026-12-04 |            |   1.26 |   0.25 |   0.49 |   396277.00 |     -20.93 |             -1.79 |        -6.36 |
+|  51 | AES      | The AES Corporation             | True            |   15.04 |            10.73 |      2 | 2026-12-04 | 2026-12-03 | nan    | nan    | nan    | 74496917.00 |     nan    |             -0.07 |        -0.07 |
+|  52 | MRNA     | Moderna, Inc.                   | False           |  253.34 |           102.51 |     10 | 2026-11-04 | 2026-10-21 |   3.00 |  10.80 | 893.88 |  7754730.00 |      -6.98 |             -9.78 |       -49.08 |
+|  53 | DELL     | Dell Technologies Inc.          | False           |  355.17 |           225.82 |      8 | 2026-10-09 | 2026-09-17 |  -5.59 |  12.06 | 158.23 |  6819727.00 |      -7.48 |            -40.28 |       -40.28 |
+|  54 | FTNT     | Fortinet, Inc.                  | False           |  178.25 |           130.96 |     18 | 2026-10-12 | 2026-10-09 |   8.31 |  27.80 | 109.26 |  9513047.00 |      -9.96 |             -9.58 |        -9.58 |
+|  55 | AMD      | Advanced Micro Devices, Inc.    | False           |  451.14 |           746.67 |      8 | 2026-10-07 | 2026-10-06 |  -8.01 |   6.27 | 108.88 | 34429562.00 |      22.00 |            -31.49 |       -31.49 |
+|  56 | CRWD     | CrowdStrike Holdings, Inc.      | False           |  267.31 |           275.49 |     17 | 2026-10-06 | 2026-10-05 |  -1.59 |  23.07 | 108.38 | 11690895.00 |     -49.29 |             -6.86 |        -6.86 |
+|  57 | VLO      | Valero Energy Corporation       | False           |  356.38 |            99.39 |     16 | 2026-10-14 | 2026-10-13 |  -0.13 |   8.19 | 107.48 |  1756178.00 |     -21.63 |            -22.50 |       -22.50 |
+|  58 | MPC      | Marathon Petroleum Corporation  | False           |  376.21 |           102.44 |     18 | 2026-10-16 | 2026-10-15 |   0.11 |   4.56 | 100.70 |  1624680.00 |       3.12 |            -23.63 |       -23.63 |
+|  59 | CRL      | Charles River Laboratories Inte | False           |  363.49 |            17.42 |      7 | 2026-10-29 | 2026-10-28 |   1.10 |   7.74 |  97.51 |   558979.00 |     -28.46 |             -4.25 |       -21.02 |
+|  60 | VTRS     | Viatris Inc.                    | False           |   20.46 |            23.46 |     17 | 2026-11-13 | 2026-11-11 |   2.97 |   1.29 |  95.83 |  6935687.00 |      15.48 |             -2.90 |       -66.39 |
+|  61 | PSX      | Phillips 66                     | False           |  251.83 |            98.23 |     17 | 2026-10-16 | 2026-10-14 |   0.24 |   4.01 |  85.35 |  2172827.00 |       1.47 |            -15.45 |       -15.45 |
+|  62 | APA      | APA Corporation                 | False           |   45.36 |            15.23 |     16 | 2026-10-30 | 2026-10-29 |   0.35 |  -1.61 |  74.68 |  5863062.00 |       8.23 |            -14.35 |       -57.11 |
+|  63 | CNC      | Centene Corporation             | False           |   65.27 |            32.31 |      9 | 2026-11-04 | 2026-10-22 |   0.55 |  -0.78 |  68.01 |  3336697.00 |     -14.84 |            -16.41 |       -33.76 |
+|  64 | BIIB     | Biogen Inc.                     | False           |  301.54 |            44.57 |     23 | 2026-12-03 | 2026-11-24 |  -2.18 |  14.13 |  65.70 |  1982621.00 |     -66.02 |             -2.99 |       -37.20 |
+|  65 | FFIV     | F5, Inc.                        | False           |  395.90 |            22.54 |     13 | 2026-10-13 | 2026-10-12 |   1.02 |  22.62 |  62.70 |  2182863.00 |     -23.48 |            -18.08 |       -18.08 |
+|  66 | PAYC     | Paycom Software, Inc.           | False           |  256.66 |            11.56 |     11 | 2026-10-23 | 2026-10-22 |   3.10 |   4.52 |  55.82 |   745653.00 |      -1.68 |             -6.60 |       -52.75 |
+|  67 | RVTY     | Revvity, Inc.                   | False           |  157.53 |            17.59 |     16 | 2026-10-29 | 2026-10-28 |   1.07 |   4.14 |  53.99 |   923957.00 |      13.62 |             -8.27 |       -21.52 |
+|  68 | COP      | ConocoPhillips                  | False           |  137.33 |           162.37 |     21 | 2026-10-30 | 2026-10-29 |  -0.13 |   0.39 |  51.72 |  4345752.00 |     -20.75 |            -10.40 |       -10.40 |
+|  69 | NTAP     | NetApp, Inc.                    | False           |  172.42 |            33.70 |      9 | 2026-10-13 | 2026-10-12 |  -1.58 |  -0.14 |  50.94 |  2007495.00 |     -45.22 |            -28.42 |       -28.42 |
+|  70 | BDX      | Becton, Dickinson and Company   | False           |  217.58 |            58.99 |     26 | 2026-11-27 | 2026-11-25 |   1.14 |  -0.81 |  46.41 |  1243423.00 |      11.67 |             -2.33 |        -2.33 |
+|  71 | TRV      | The Travelers Companies, Inc.   | False           |  407.72 |            83.56 |      6 | 2026-11-04 | 2026-10-26 |   1.38 |   0.11 |  46.35 |  1115788.00 |     -40.36 |             -2.46 |        -2.46 |
+|  72 | GILD     | Gilead Sciences, Inc.           | False           |  174.92 |           216.96 |     13 | 2026-11-27 | 2026-11-25 |   1.82 |  -1.18 |  46.18 |  6148036.00 |      17.39 |             -2.65 |        -2.65 |
+|  73 | CVX      | Chevron Corporation             | False           |  212.31 |           414.27 |     21 | 2026-10-30 | 2026-10-29 |  -0.01 |  -0.07 |  44.52 |  5242021.00 |       1.63 |             -9.48 |        -9.48 |
+|  74 | MAR      | Marriott International          | False           |  423.03 |           108.93 |     10 | 2026-12-03 | 2026-12-02 |  -0.24 |   0.48 |  44.01 |  1256787.00 |      29.02 |             -2.20 |        -2.20 |
+|  75 | AIZ      | Assurant, Inc.                  | False           |  315.97 |            15.50 |     13 | 2026-11-30 | 2026-11-27 |   1.21 |  -3.72 |  42.38 |   364553.00 |     -19.56 |             -4.25 |        -4.25 |
+|  76 | XOM      | ExxonMobil Holdings Corporation | False           |  162.30 |           662.06 |     14 | 2026-10-30 | 2026-10-29 |   0.58 |   1.32 |  42.22 | 10930444.00 |       7.32 |            -13.36 |       -13.36 |
+|  77 | HAS      | Hasbro, Inc.                    | False           |  112.62 |            15.75 |     12 | 2026-11-11 | 2026-11-10 |   0.68 |   3.24 |  41.56 |  2598391.00 |      60.92 |             -9.09 |        -9.09 |
+|  78 | LLY      | Eli Lilly and Company           | False           | 1424.07 |          1268.48 |      7 | 2026-11-13 | 2026-11-11 |   2.38 |   2.28 |  41.22 |  2916130.00 |      10.06 |             -3.47 |        -3.47 |
+|  79 | DE       | Deere & Company                 | False           |  670.16 |           180.69 |      6 | 2026-09-23 | 2026-09-22 |   0.66 |   2.43 |  40.32 |   843135.00 |     -19.19 |             -6.86 |        -6.86 |
+|  80 | KEYS     | Keysight Technologies Inc.      | False           |  291.74 |            49.57 |      5 | 2026-10-09 | 2026-10-06 |  -3.73 |   4.66 |  39.54 |   900504.00 |     -27.52 |            -25.18 |       -25.18 |
+|  81 | KO       | Coca-Cola Company (The)         | False           |   95.72 |           411.78 |     21 | 2026-11-17 | 2026-11-16 |   0.92 |  -1.18 |  39.28 | 18966733.00 |      30.57 |             -4.28 |        -4.28 |
+|  82 | EOG      | EOG Resources, Inc.             | False           |  149.91 |            77.73 |     13 | 2026-10-30 | 2026-10-29 |   0.11 |   0.81 |  37.91 |  2861825.00 |      -2.57 |             -9.65 |        -9.65 |
+|  83 | STT      | State Street Corporation        | False           |  163.19 |            44.40 |      5 | 2026-09-11 | 2026-09-04 |  -0.64 |  -0.91 |  37.08 |  1045426.00 |     -19.78 |            -16.27 |       -16.27 |
+|  84 | CAH      | Cardinal Health, Inc.           | False           |  270.11 |            62.43 |     12 | 2026-11-30 | 2026-11-27 |   0.70 |  -4.51 |  36.89 |  1359361.00 |     -28.00 |             -5.65 |        -5.65 |
+|  85 | HLT      | Hilton Worldwide Holdings Inc.  | False           |  369.84 |            82.29 |     10 | 2026-12-02 | 2026-11-16 |   0.25 |   0.01 |  35.49 |  1304223.00 |     -29.70 |             -2.98 |        -2.98 |
+|  86 | JNJ      | Johnson & Johnson               | False           |  268.29 |           645.86 |      8 | 2026-11-13 | 2026-11-12 |   1.48 |  -2.62 |  35.30 |  6795840.00 |      17.71 |             -7.10 |        -7.10 |
+|  87 | EG       | Everest Group, Ltd.             | False           |  416.28 |            15.42 |     12 | 2026-11-30 | 2026-11-27 |  -0.21 |  -4.52 |  35.05 |   342663.00 |     -25.83 |             -4.91 |        -4.91 |
+|  88 | IEX      | IDEX Corporation                | False           |  236.56 |            17.38 |      6 | 2026-12-03 | 2026-12-01 |  -0.90 |   4.02 |  33.95 |   568552.00 |      -7.70 |             -2.66 |        -2.66 |
+|  89 | FAST     | Fastenal Company                | False           |   54.33 |            62.33 |     15 | 2026-11-13 | 2026-11-12 |   1.34 |   1.72 |  32.94 |  6562200.00 |      45.70 |             -3.45 |        -3.45 |
+|  90 | PM       | Philip Morris International Inc | False           |  190.62 |           297.11 |      5 | 2026-11-04 | 2026-10-30 |   1.37 |   1.50 |  32.83 |  4183595.00 |     -14.31 |            -11.07 |       -11.07 |
+|  91 | V        | Visa Inc.                       | False           |  430.97 |           804.10 |     22 | 2026-12-02 | 2026-11-04 |   0.15 |   0.33 |  32.79 |  4898302.00 |     -12.32 |             -2.37 |        -2.37 |
+|  92 | MCK      | McKesson Corporation            | False           | 1073.80 |           123.98 |      9 | 2026-11-16 | 2026-11-13 |   1.80 |  -0.09 |  32.40 |   482822.00 |     -37.23 |             -4.17 |        -4.17 |
+|  93 | IFF      | International Flavors & Fragran | False           |   85.72 |            21.46 |     14 | 2026-11-02 | 2026-10-30 |   1.00 |   0.59 |  31.79 |  2221589.00 |      71.66 |            -10.02 |       -37.29 |
+|  94 | SBUX     | Starbucks Corporation           | False           |  109.37 |           124.69 |     11 | 2026-12-02 | 2026-12-01 |  -0.03 |   0.52 |  31.78 |  6213670.00 |      15.05 |             -2.45 |        -2.63 |
+|  95 | MET      | MetLife, Inc.                   | False           |   99.53 |            62.55 |     10 | 2026-11-04 | 2026-10-22 |   0.05 |  -1.52 |  31.02 |  2544240.00 |     -31.23 |             -6.74 |        -6.74 |
+|  96 | CL       | Colgate-Palmolive Company       | False           |   99.08 |            78.76 |      5 | 2026-11-16 | 2026-11-13 |   0.63 |  -0.68 |  30.74 |  4443711.00 |      16.31 |             -2.68 |        -4.46 |
+
+---
 ## Snapshot: 2026-11-27 | Generated: 2026-11-28 00:17 UTC
 
 ### 🚀 AI Momentum Analysis

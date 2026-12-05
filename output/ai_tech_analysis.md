@@ -1,6 +1,124 @@
 # S&P 500 Momentum Tracker - Tech (IT + Communication Services) AI Analysis
 
 ---
+## Snapshot: 2026-12-04 | Generated: 2026-12-05 00:17 UTC
+
+### 🚀 AI Momentum Analysis
+
+## 🚀 TOP MOMENTUM PICKS
+
+
+1. **Palo Alto Networks, Inc. (PANW)**
+   - **Price**: $466.61
+   - **Market Cap**: $383.09B
+   - **% 1Y**: 138.46%
+   - **% 1W**: 27.22%
+   - **Volume**: 9,371,891
+
+2. **Fortinet, Inc. (FTNT)**
+   - **Price**: $178.25
+   - **Market Cap**: $130.96B
+   - **% 1Y**: 109.26%
+   - **% 1W**: 27.80%
+   - **Volume**: 9,513,047
+
+3. **Advanced Micro Devices, Inc. (AMD)**
+   - **Price**: $451.14
+   - **Market Cap**: $746.67B
+   - **% 1Y**: 108.88%
+   - **% 1W**: 6.27%
+   - **Volume**: 34,429,562
+
+4. **CrowdStrike Holdings, Inc. (CRWD)**
+   - **Price**: $267.31
+   - **Market Cap**: $275.49B
+   - **% 1Y**: 108.38%
+   - **% 1W**: 23.07%
+   - **Volume**: 11,690,895
+
+5. **VeriSign, Inc. (VRSN)**
+   - **Price**: $337.42
+   - **Market Cap**: $30.27B
+   - **% 1Y**: 37.33%
+   - **% 1W**: 5.38%
+   - **Volume**: 1,189,952
+
+## 📈 EARLY / BREAKOUT WATCH
+
+
+1. **Motorola Solutions, Inc. (MSI)**
+   - **Price**: $566.97
+   - **Market Cap**: $93.74B
+   - **% 1Y**: 54.39%
+   - **% 1W**: 4.06%
+   - **Volume**: 1,077,489
+
+2. **Live Nation Entertainment, Inc. (LYV)**
+   - **Price**: $191.65
+   - **Market Cap**: $45.17B
+   - **% 1Y**: 37.21%
+   - **% 1W**: 5.08%
+   - **Volume**: 1,686,060
+
+3. **Gen Digital Inc. (GEN)**
+   - **Price**: $32.27
+   - **Market Cap**: $19.15B
+   - **% 1Y**: 21.56%
+   - **% 1W**: 5.91%
+   - **Volume**: 8,163,333
+
+## ⚠️ CAUTION
+
+
+1. **Dell Technologies Inc. (DELL)**
+   - **% 1Y**: 158.23%
+   - **% 1W**: 12.06%
+   - **Volume**: 6,819,727
+   - **Caution**: High hits but range-bound with a significant drop in % 1D.
+
+2. **Walt Disney Company (DIS)**
+   - **% 1Y**: 25.07%
+   - **% 1W**: 2.19%
+   - **Volume**: 9,134,822
+   - **Caution**: High hits but low % 1Y and weak momentum.
+
+3. **HP Inc. (HPQ)**
+   - **% 1Y**: 27.82%
+   - **% 1W**: -2.02%
+   - **Volume**: 11,402,435
+   - **Caution**: High hits but low % 1Y and negative momentum.
+
+### 📊 Tech Screen — IT & Communication Services — Stocks at Highs
+
+**Total: 8 stocks** | 🏆 At ATH: 5 | 🔥 At 52W High only: 3
+
+> **Columns**: **At high today** = in today's at-52W/ATH set; **False** = still shown (history + ranked by % 1Y / market cap / hits). | Hits = cumulative high hits | % 1D/1W/1Y = price changes | Vol % 1D = volume vs prior day
+
+|   # | Ticker   | Name                            | At high today   |   Price |   Market Cap (B) |   Hits | Last Hit   | 2nd Last   |   % 1D |   % 1W |   % 1Y |         Vol |   Vol % 1D |   % From 52W High |   % From ATH |
+|-----|----------|---------------------------------|-----------------|---------|------------------|--------|------------|------------|--------|--------|--------|-------------|------------|-------------------|--------------|
+|   1 | PANW     | Palo Alto Networks, Inc.        | True            |  466.61 |           383.09 |      7 | 2026-12-04 | 2026-10-06 |   1.02 |  27.22 | 138.46 |  9371791.00 |     -53.27 |             -1.62 |        -1.62 |
+|   2 | MSI      | Motorola Solutions, Inc.        | True            |  566.97 |            93.74 |     16 | 2026-12-04 | 2026-12-03 |   0.23 |   4.06 |  54.39 |  1077489.00 |      32.61 |             -1.31 |        -1.31 |
+|   3 | OMC      | Omnicom Group Inc.              | True            |   93.47 |            25.50 |     17 | 2026-12-04 | 2026-12-03 |   1.30 |   1.34 |  38.73 |  2454394.00 |     103.23 |             -1.77 |        -5.78 |
+|   4 | VRSN     | VeriSign, Inc.                  | True            |  337.42 |            30.27 |     17 | 2026-12-04 | 2026-12-02 |   3.32 |   5.38 |  37.33 |  1189952.00 |      45.06 |             -1.88 |        -1.88 |
+|   5 | LYV      | Live Nation Entertainment, Inc. | True            |  191.65 |            45.17 |      4 | 2026-12-04 | 2026-12-03 |   1.19 |   5.08 |  37.21 |  1686060.00 |     -14.11 |             -0.66 |        -0.66 |
+|   6 | DIS      | Walt Disney Company (The)       | True            |  130.03 |           222.10 |     17 | 2026-12-04 | 2026-12-03 |   0.06 |   2.19 |  25.07 |  9134822.00 |     -25.62 |             -1.22 |       -33.94 |
+|   7 | GEN      | Gen Digital Inc.                | True            |   32.27 |            19.15 |      9 | 2026-12-04 | 2026-12-03 |   3.03 |   5.91 |  21.56 |  8163333.00 |      -6.39 |             -0.59 |        -0.59 |
+|   8 | PTC      | PTC Inc.                        | True            |  196.50 |            21.42 |     22 | 2026-12-04 | 2026-12-03 |  -0.05 |  -0.18 |  10.08 |  1033444.00 |     -14.20 |             -0.29 |       -10.56 |
+|   9 | DELL     | Dell Technologies Inc.          | False           |  355.17 |           225.82 |      8 | 2026-10-09 | 2026-09-17 |  -5.59 |  12.06 | 158.23 |  6819727.00 |      -7.48 |            -40.28 |       -40.28 |
+|  10 | FTNT     | Fortinet, Inc.                  | False           |  178.25 |           130.96 |     18 | 2026-10-12 | 2026-10-09 |   8.31 |  27.80 | 109.26 |  9513047.00 |      -9.96 |             -9.58 |        -9.58 |
+|  11 | AMD      | Advanced Micro Devices, Inc.    | False           |  451.14 |           746.67 |      8 | 2026-10-07 | 2026-10-06 |  -8.01 |   6.27 | 108.88 | 34429562.00 |      22.00 |            -31.49 |       -31.49 |
+|  12 | CRWD     | CrowdStrike Holdings, Inc.      | False           |  267.31 |           275.49 |     17 | 2026-10-06 | 2026-10-05 |  -1.59 |  23.07 | 108.38 | 11690895.00 |     -49.29 |             -6.86 |        -6.86 |
+|  13 | FFIV     | F5, Inc.                        | False           |  395.90 |            22.54 |     13 | 2026-10-13 | 2026-10-12 |   1.02 |  22.62 |  62.70 |  2182863.00 |     -23.48 |            -18.08 |       -18.08 |
+|  14 | NTAP     | NetApp, Inc.                    | False           |  172.42 |            33.70 |      9 | 2026-10-13 | 2026-10-12 |  -1.58 |  -0.14 |  50.94 |  2007495.00 |     -45.22 |            -28.42 |       -28.42 |
+|  15 | KEYS     | Keysight Technologies Inc.      | False           |  291.74 |            49.57 |      5 | 2026-10-09 | 2026-10-06 |  -3.73 |   4.66 |  39.54 |   900504.00 |     -27.52 |            -25.18 |       -25.18 |
+|  16 | CDW      | CDW Corporation                 | False           |  183.99 |            22.96 |     11 | 2026-11-27 | 2026-11-25 |   1.53 |   2.73 |  29.85 |  1053095.00 |     -29.03 |             -2.58 |       -27.02 |
+|  17 | HPQ      | HP Inc.                         | False           |   31.50 |            28.41 |      6 | 2026-09-11 | 2026-09-10 |  -0.13 |  -2.02 |  27.82 | 11402435.00 |     -17.15 |            -13.06 |       -13.44 |
+|  18 | ZBRA     | Zebra Technologies Corporation  | False           |  332.15 |            15.64 |      8 | 2026-10-23 | 2026-10-21 |   0.99 |   0.20 |  26.27 |   413231.00 |      40.22 |            -15.44 |       -45.99 |
+|  19 | VZ       | Verizon Communications Inc.     | False           |   48.45 |           200.81 |     10 | 2026-09-15 | 2026-09-14 |   2.15 |   1.91 |  25.24 | 22617463.00 |      70.83 |             -4.78 |        -4.78 |
+|  20 | AAPL     | Apple Inc.                      | False           |  345.87 |          5026.25 |     25 | 2026-11-30 | 2026-11-27 |  -0.28 |  -3.53 |  23.65 | 33524654.00 |      -0.06 |             -4.15 |        -4.15 |
+|  21 | WBD      | Warner Bros. Discovery, Inc. -  | False           |  nan    |            77.60 |     12 | 2026-10-06 | 2026-10-05 | nan    | nan    | nan    |      nan    |     nan    |            nan    |       nan    |
+
+---
 ## Snapshot: 2026-11-27 | Generated: 2026-11-28 00:17 UTC
 
 ### 🚀 AI Momentum Analysis

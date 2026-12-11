@@ -1,5 +1,5 @@
 S&P 500 Momentum Tracker - High History
-Generated: 2026-12-10 00:08:59 UTC
+Generated: 2026-12-11 00:07:21 UTC
 ==========================================================================================
 
 Stocks ranked by number of times hitting 52-Week High or All-Time High
@@ -15,13 +15,13 @@ Total unique stocks tracked: 205
 |   1 | TECH     | Bio-Techne Corp                |     57 | 2026-12-02 | 2026-12-01 | 2026-11-30 |
 |   2 | EXPD     | Expeditors International of Wa |     34 | 2026-12-08 | 2026-12-07 | 2026-12-04 |
 |   3 | DGX      | Quest Diagnostics Incorporated |     33 | 2026-12-09 | 2026-12-08 | 2026-12-07 |
-|   4 | ABBV     | AbbVie Inc.                    |     27 | 2026-11-24 | 2026-11-04 | 2026-10-30 |
-|   5 | BDX      | Becton, Dickinson and Company  |     27 | 2026-12-07 | 2026-11-27 | 2026-11-25 |
-|   6 | AWK      | American Water Works Company,  |     27 | 2026-12-09 | 2026-12-08 | 2026-12-07 |
+|   4 | AWK      | American Water Works Company,  |     28 | 2026-12-10 | 2026-12-09 | 2026-12-08 |
+|   5 | ABBV     | AbbVie Inc.                    |     27 | 2026-11-24 | 2026-11-04 | 2026-10-30 |
+|   6 | BDX      | Becton, Dickinson and Company  |     27 | 2026-12-07 | 2026-11-27 | 2026-11-25 |
 |   7 | AAPL     | Apple Inc.                     |     26 | 2026-12-08 | 2026-11-30 | 2026-11-27 |
-|   8 | V        | Visa Inc.                      |     25 | 2026-12-09 | 2026-12-08 | 2026-12-07 |
-|   9 | TMO      | Thermo Fisher Scientific Inc   |     25 | 2026-12-08 | 2026-11-11 | 2026-11-10 |
-|  10 | PTC      | PTC Inc.                       |     25 | 2026-12-09 | 2026-12-08 | 2026-12-07 |
+|   8 | PTC      | PTC Inc.                       |     26 | 2026-12-10 | 2026-12-09 | 2026-12-08 |
+|   9 | V        | Visa Inc.                      |     25 | 2026-12-09 | 2026-12-08 | 2026-12-07 |
+|  10 | TMO      | Thermo Fisher Scientific Inc   |     25 | 2026-12-08 | 2026-11-11 | 2026-11-10 |
 |  11 | LH       | Labcorp Holdings Inc.          |     24 | 2026-12-09 | 2026-12-08 | 2026-12-07 |
 |  12 | BIIB     | Biogen Inc.                    |     23 | 2026-12-03 | 2026-11-24 | 2026-11-23 |
 |  13 | ADP      | Automatic Data Processing, Inc |     23 | 2026-12-09 | 2026-12-08 | 2026-12-04 |
@@ -35,10 +35,10 @@ Total unique stocks tracked: 205
 |  21 | KO       | Coca-Cola Company (The)        |     21 | 2026-11-17 | 2026-11-16 | 2026-11-13 |
 |  22 | RSG      | Republic Services, Inc.        |     21 | 2026-11-30 | 2026-11-27 | 2026-11-25 |
 |  23 | BRK-B    | Berkshire Hathaway Inc. New    |     21 | 2026-11-17 | 2026-11-16 | 2026-11-13 |
-|  24 | OMC      | Omnicom Group Inc.             |     20 | 2026-12-09 | 2026-12-08 | 2026-12-07 |
-|  25 | AMGN     | Amgen Inc.                     |     20 | 2026-12-09 | 2026-12-08 | 2026-12-07 |
-|  26 | PFE      | Pfizer, Inc.                   |     20 | 2026-11-04 | 2026-11-02 | 2026-10-30 |
-|  27 | DIS      | Walt Disney Company (The)      |     20 | 2026-12-09 | 2026-12-08 | 2026-12-07 |
+|  24 | DIS      | Walt Disney Company (The)      |     21 | 2026-12-10 | 2026-12-09 | 2026-12-08 |
+|  25 | OMC      | Omnicom Group Inc.             |     20 | 2026-12-09 | 2026-12-08 | 2026-12-07 |
+|  26 | AMGN     | Amgen Inc.                     |     20 | 2026-12-09 | 2026-12-08 | 2026-12-07 |
+|  27 | PFE      | Pfizer, Inc.                   |     20 | 2026-11-04 | 2026-11-02 | 2026-10-30 |
 |  28 | MPC      | Marathon Petroleum Corporation |     18 | 2026-10-16 | 2026-10-15 | 2026-10-14 |
 |  29 | FTNT     | Fortinet, Inc.                 |     18 | 2026-10-12 | 2026-10-09 | 2026-10-08 |
 |  30 | MTD      | Mettler-Toledo International,  |     18 | 2026-11-04 | 2026-11-03 | 2026-10-29 |
@@ -82,16 +82,16 @@ Total unique stocks tracked: 205
 |  68 | HAS      | Hasbro, Inc.                   |     12 | 2026-11-11 | 2026-11-10 | 2026-11-04 |
 |  69 | EG       | Everest Group, Ltd.            |     12 | 2026-11-30 | 2026-11-27 | 2026-11-25 |
 |  70 | MAR      | Marriott International         |     12 | 2026-12-08 | 2026-12-07 | 2026-12-03 |
-|  71 | SBUX     | Starbucks Corporation          |     11 | 2026-12-02 | 2026-12-01 | 2026-11-30 |
-|  72 | PAYC     | Paycom Software, Inc.          |     11 | 2026-10-23 | 2026-10-22 | 2026-10-21 |
-|  73 | GEN      | Gen Digital Inc.               |     11 | 2026-12-09 | 2026-12-08 | 2026-12-04 |
-|  74 | WST      | West Pharmaceutical Services,  |     11 | 2026-10-29 | 2026-10-28 | 2026-10-27 |
-|  75 | HLT      | Hilton Worldwide Holdings Inc. |     11 | 2026-12-08 | 2026-12-02 | 2026-11-16 |
-|  76 | CDW      | CDW Corporation                |     11 | 2026-11-27 | 2026-11-25 | 2026-11-12 |
-|  77 | MAS      | Masco Corporation              |     11 | 2026-12-04 | 2026-12-03 | 2026-12-02 |
-|  78 | EXR      | Extra Space Storage Inc        |     11 | 2026-12-08 | 2026-12-07 | 2026-12-04 |
-|  79 | YUM      | Yum! Brands, Inc.              |     11 | 2026-12-09 | 2026-12-08 | 2026-12-07 |
-|  80 | CME      | CME Group Inc.                 |     11 | 2026-12-09 | 2026-12-08 | 2026-12-07 |
+|  71 | YUM      | Yum! Brands, Inc.              |     12 | 2026-12-10 | 2026-12-09 | 2026-12-08 |
+|  72 | CME      | CME Group Inc.                 |     12 | 2026-12-10 | 2026-12-09 | 2026-12-08 |
+|  73 | SBUX     | Starbucks Corporation          |     11 | 2026-12-02 | 2026-12-01 | 2026-11-30 |
+|  74 | PAYC     | Paycom Software, Inc.          |     11 | 2026-10-23 | 2026-10-22 | 2026-10-21 |
+|  75 | GEN      | Gen Digital Inc.               |     11 | 2026-12-09 | 2026-12-08 | 2026-12-04 |
+|  76 | WST      | West Pharmaceutical Services,  |     11 | 2026-10-29 | 2026-10-28 | 2026-10-27 |
+|  77 | HLT      | Hilton Worldwide Holdings Inc. |     11 | 2026-12-08 | 2026-12-02 | 2026-11-16 |
+|  78 | CDW      | CDW Corporation                |     11 | 2026-11-27 | 2026-11-25 | 2026-11-12 |
+|  79 | MAS      | Masco Corporation              |     11 | 2026-12-04 | 2026-12-03 | 2026-12-02 |
+|  80 | EXR      | Extra Space Storage Inc        |     11 | 2026-12-08 | 2026-12-07 | 2026-12-04 |
 |  81 | MTCH     | Match Group, Inc.              |     10 | 2026-10-22 | 2026-10-21 | 2026-10-20 |
 |  82 | MET      | MetLife, Inc.                  |     10 | 2026-11-04 | 2026-10-22 | 2026-10-21 |
 |  83 | MRNA     | Moderna, Inc.                  |     10 | 2026-11-04 | 2026-10-21 | 2026-10-20 |
@@ -118,13 +118,13 @@ Total unique stocks tracked: 205
 | 104 | MDLZ     | Mondelez International, Inc.   |      8 | 2026-11-27 | 2026-11-25 | 2026-11-16 |
 | 105 | BLK      | BlackRock, Inc.                |      8 | 2026-11-13 | 2026-11-11 | 2026-11-10 |
 | 106 | AJG      | Arthur J. Gallagher & Co.      |      8 | 2026-12-04 | 2026-11-30 | 2026-11-27 |
-| 107 | PANW     | Palo Alto Networks, Inc.       |      7 | 2026-12-04 | 2026-10-06 | 2026-10-05 |
-| 108 | VRTX     | Vertex Pharmaceuticals Incorpo |      7 | 2026-11-25 | 2026-11-24 | 2026-10-30 |
-| 109 | DVN      | Devon Energy Corporation       |      7 | 2026-10-30 | 2026-10-29 | 2026-10-28 |
-| 110 | CRL      | Charles River Laboratories Int |      7 | 2026-10-29 | 2026-10-28 | 2026-10-27 |
-| 111 | LLY      | Eli Lilly and Company          |      7 | 2026-11-13 | 2026-11-11 | 2026-11-10 |
-| 112 | CBOE     | Cboe Global Markets, Inc.      |      7 | 2026-12-09 | 2026-12-08 | 2026-12-07 |
-| 113 | LYV      | Live Nation Entertainment, Inc |      7 | 2026-12-09 | 2026-12-08 | 2026-12-07 |
+| 107 | LYV      | Live Nation Entertainment, Inc |      8 | 2026-12-10 | 2026-12-09 | 2026-12-08 |
+| 108 | PANW     | Palo Alto Networks, Inc.       |      7 | 2026-12-04 | 2026-10-06 | 2026-10-05 |
+| 109 | VRTX     | Vertex Pharmaceuticals Incorpo |      7 | 2026-11-25 | 2026-11-24 | 2026-10-30 |
+| 110 | DVN      | Devon Energy Corporation       |      7 | 2026-10-30 | 2026-10-29 | 2026-10-28 |
+| 111 | CRL      | Charles River Laboratories Int |      7 | 2026-10-29 | 2026-10-28 | 2026-10-27 |
+| 112 | LLY      | Eli Lilly and Company          |      7 | 2026-11-13 | 2026-11-11 | 2026-11-10 |
+| 113 | CBOE     | Cboe Global Markets, Inc.      |      7 | 2026-12-09 | 2026-12-08 | 2026-12-07 |
 | 114 | HPQ      | HP Inc.                        |      6 | 2026-09-11 | 2026-09-10 | 2026-09-09 |
 | 115 | DE       | Deere & Company                |      6 | 2026-09-23 | 2026-09-22 | 2026-09-04 |
 | 116 | JCI      | Johnson Controls International |      6 | 2026-10-29 | 2026-10-28 | 2026-10-09 |

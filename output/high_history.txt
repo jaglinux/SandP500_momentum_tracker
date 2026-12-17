@@ -1,5 +1,5 @@
 S&P 500 Momentum Tracker - High History
-Generated: 2026-12-16 00:07:37 UTC
+Generated: 2026-12-17 00:08:22 UTC
 ==========================================================================================
 
 Stocks ranked by number of times hitting 52-Week High or All-Time High
@@ -7,8 +7,8 @@ Higher hits = stronger momentum
 
 Total unique stocks tracked: 206
 🚀 High momentum (3+ hits): 161
-📈 Building momentum (2 hits): 17
-✨ New breakouts (1 hit): 28
+📈 Building momentum (2 hits): 18
+✨ New breakouts (1 hit): 27
 
 |   # | Ticker   | Name                           |   Hits | Last Hit   | 2nd Last   | 3rd Last   |
 |-----|----------|--------------------------------|--------|------------|------------|------------|
@@ -16,7 +16,7 @@ Total unique stocks tracked: 206
 |   2 | EXPD     | Expeditors International of Wa |     34 | 2026-12-08 | 2026-12-07 | 2026-12-04 |
 |   3 | DGX      | Quest Diagnostics Incorporated |     33 | 2026-12-09 | 2026-12-08 | 2026-12-07 |
 |   4 | AWK      | American Water Works Company,  |     30 | 2026-12-14 | 2026-12-11 | 2026-12-10 |
-|   5 | PTC      | PTC Inc.                       |     29 | 2026-12-15 | 2026-12-14 | 2026-12-11 |
+|   5 | PTC      | PTC Inc.                       |     30 | 2026-12-16 | 2026-12-15 | 2026-12-14 |
 |   6 | ABBV     | AbbVie Inc.                    |     27 | 2026-11-24 | 2026-11-04 | 2026-10-30 |
 |   7 | BDX      | Becton, Dickinson and Company  |     27 | 2026-12-07 | 2026-11-27 | 2026-11-25 |
 |   8 | AAPL     | Apple Inc.                     |     26 | 2026-12-08 | 2026-11-30 | 2026-11-27 |
@@ -125,17 +125,17 @@ Total unique stocks tracked: 206
 | 111 | CRL      | Charles River Laboratories Int |      7 | 2026-10-29 | 2026-10-28 | 2026-10-27 |
 | 112 | LLY      | Eli Lilly and Company          |      7 | 2026-11-13 | 2026-11-11 | 2026-11-10 |
 | 113 | CBOE     | Cboe Global Markets, Inc.      |      7 | 2026-12-09 | 2026-12-08 | 2026-12-07 |
-| 114 | HPQ      | HP Inc.                        |      6 | 2026-09-11 | 2026-09-10 | 2026-09-09 |
-| 115 | DE       | Deere & Company                |      6 | 2026-09-23 | 2026-09-22 | 2026-09-04 |
-| 116 | JCI      | Johnson Controls International |      6 | 2026-10-29 | 2026-10-28 | 2026-10-09 |
-| 117 | IEX      | IDEX Corporation               |      6 | 2026-12-03 | 2026-12-01 | 2026-11-11 |
-| 118 | CI       | The Cigna Group                |      6 | 2026-10-22 | 2026-10-21 | 2026-10-20 |
-| 119 | TRV      | The Travelers Companies, Inc.  |      6 | 2026-11-04 | 2026-10-26 | 2026-10-22 |
-| 120 | SJM      | The J.M. Smucker Company       |      6 | 2026-12-04 | 2026-11-20 | 2026-11-18 |
-| 121 | PKG      | Packaging Corporation of Ameri |      6 | 2026-11-04 | 2026-11-03 | 2026-11-02 |
-| 122 | ECL      | Ecolab Inc.                    |      6 | 2026-12-04 | 2026-11-04 | 2026-11-03 |
-| 123 | WRB      | W.R. Berkley Corporation       |      6 | 2026-11-27 | 2026-11-25 | 2026-11-24 |
-| 124 | WELL     | Welltower Inc.                 |      6 | 2026-12-14 | 2026-12-08 | 2026-12-07 |
+| 114 | WELL     | Welltower Inc.                 |      7 | 2026-12-16 | 2026-12-14 | 2026-12-08 |
+| 115 | HPQ      | HP Inc.                        |      6 | 2026-09-11 | 2026-09-10 | 2026-09-09 |
+| 116 | DE       | Deere & Company                |      6 | 2026-09-23 | 2026-09-22 | 2026-09-04 |
+| 117 | JCI      | Johnson Controls International |      6 | 2026-10-29 | 2026-10-28 | 2026-10-09 |
+| 118 | IEX      | IDEX Corporation               |      6 | 2026-12-03 | 2026-12-01 | 2026-11-11 |
+| 119 | CI       | The Cigna Group                |      6 | 2026-10-22 | 2026-10-21 | 2026-10-20 |
+| 120 | TRV      | The Travelers Companies, Inc.  |      6 | 2026-11-04 | 2026-10-26 | 2026-10-22 |
+| 121 | SJM      | The J.M. Smucker Company       |      6 | 2026-12-04 | 2026-11-20 | 2026-11-18 |
+| 122 | PKG      | Packaging Corporation of Ameri |      6 | 2026-11-04 | 2026-11-03 | 2026-11-02 |
+| 123 | ECL      | Ecolab Inc.                    |      6 | 2026-12-04 | 2026-11-04 | 2026-11-03 |
+| 124 | WRB      | W.R. Berkley Corporation       |      6 | 2026-11-27 | 2026-11-25 | 2026-11-24 |
 | 125 | STT      | State Street Corporation       |      5 | 2026-09-11 | 2026-09-04 | 2026-09-03 |
 | 126 | KEYS     | Keysight Technologies Inc.     |      5 | 2026-10-09 | 2026-10-06 | 2026-10-05 |
 | 127 | PM       | Philip Morris International In |      5 | 2026-11-04 | 2026-10-30 | 2026-10-29 |
@@ -190,31 +190,31 @@ Total unique stocks tracked: 206
 | 176 | AVY      | Avery Dennison Corporation     |      2 | 2026-11-27 | 2026-11-04 |            |
 | 177 | WMT      | Walmart Inc.                   |      2 | 2026-11-27 | 2026-11-24 |            |
 | 178 | AES      | The AES Corporation            |      2 | 2026-12-04 | 2026-12-03 |            |
-| 179 | PFG      | Principal Financial Group Inc  |      1 | 2026-09-03 |            |            |
-| 180 | IBKR     | Interactive Brokers Group, Inc |      1 | 2026-08-31 |            |            |
-| 181 | SLB      | SLB Limited                    |      1 | 2026-08-31 |            |            |
-| 182 | OKE      | ONEOK, Inc.                    |      1 | 2026-08-31 |            |            |
-| 183 | CPAY     | Corpay, Inc.                   |      1 | 2026-09-03 |            |            |
-| 184 | JPM      | JP Morgan Chase & Co.          |      1 | 2026-09-03 |            |            |
-| 185 | CTVA     | Corteva, Inc.                  |      1 | 2026-09-02 |            |            |
-| 186 | AMP      | Ameriprise Financial, Inc.     |      1 | 2026-09-03 |            |            |
-| 187 | NWS      | News Corporation               |      1 | 2026-08-27 |            |            |
-| 188 | CF       | CF Industries Holdings, Inc.   |      1 | 2026-09-02 |            |            |
-| 189 | CRM      | Salesforce, Inc.               |      1 | 2026-09-03 |            |            |
-| 190 | META     | Meta Platforms, Inc.           |      1 | 2026-09-24 |            |            |
-| 191 | DDOG     | Datadog, Inc.                  |      1 | 2026-10-09 |            |            |
-| 192 | AMT      | American Tower Corporation (RE |      1 | 2026-10-23 |            |            |
-| 193 | DHR      | Danaher Corporation            |      1 | 2026-10-29 |            |            |
-| 194 | AMCR     | Amcor plc                      |      1 | 2026-11-02 |            |            |
-| 195 | PRU      | Prudential Financial, Inc.     |      1 | 2026-11-04 |            |            |
-| 196 | RL       | Ralph Lauren Corporation       |      1 | 2026-11-04 |            |            |
-| 197 | UNP      | Union Pacific Corporation      |      1 | 2026-11-04 |            |            |
-| 198 | CCI      | Crown Castle Inc.              |      1 | 2026-11-04 |            |            |
-| 199 | BF-B     | Brown Forman Inc               |      1 | 2026-11-04 |            |            |
-| 200 | ABNB     | Airbnb, Inc.                   |      1 | 2026-11-06 |            |            |
-| 201 | STE      | STERIS plc (Ireland)           |      1 | 2026-11-13 |            |            |
-| 202 | ZBH      | Zimmer Biomet Holdings, Inc.   |      1 | 2026-11-27 |            |            |
-| 203 | EL       | Estee Lauder Companies, Inc. ( |      1 | 2026-12-02 |            |            |
-| 204 | TDY      | Teledyne Technologies Incorpor |      1 | 2026-12-03 |            |            |
-| 205 | CMG      | Chipotle Mexican Grill, Inc.   |      1 | 2026-12-09 |            |            |
-| 206 | TKO      | TKO Group Holdings, Inc.       |      1 | 2026-12-15 |            |            |
+| 179 | TKO      | TKO Group Holdings, Inc.       |      2 | 2026-12-16 | 2026-12-15 |            |
+| 180 | PFG      | Principal Financial Group Inc  |      1 | 2026-09-03 |            |            |
+| 181 | IBKR     | Interactive Brokers Group, Inc |      1 | 2026-08-31 |            |            |
+| 182 | SLB      | SLB Limited                    |      1 | 2026-08-31 |            |            |
+| 183 | OKE      | ONEOK, Inc.                    |      1 | 2026-08-31 |            |            |
+| 184 | CPAY     | Corpay, Inc.                   |      1 | 2026-09-03 |            |            |
+| 185 | JPM      | JP Morgan Chase & Co.          |      1 | 2026-09-03 |            |            |
+| 186 | CTVA     | Corteva, Inc.                  |      1 | 2026-09-02 |            |            |
+| 187 | AMP      | Ameriprise Financial, Inc.     |      1 | 2026-09-03 |            |            |
+| 188 | NWS      | News Corporation               |      1 | 2026-08-27 |            |            |
+| 189 | CF       | CF Industries Holdings, Inc.   |      1 | 2026-09-02 |            |            |
+| 190 | CRM      | Salesforce, Inc.               |      1 | 2026-09-03 |            |            |
+| 191 | META     | Meta Platforms, Inc.           |      1 | 2026-09-24 |            |            |
+| 192 | DDOG     | Datadog, Inc.                  |      1 | 2026-10-09 |            |            |
+| 193 | AMT      | American Tower Corporation (RE |      1 | 2026-10-23 |            |            |
+| 194 | DHR      | Danaher Corporation            |      1 | 2026-10-29 |            |            |
+| 195 | AMCR     | Amcor plc                      |      1 | 2026-11-02 |            |            |
+| 196 | PRU      | Prudential Financial, Inc.     |      1 | 2026-11-04 |            |            |
+| 197 | RL       | Ralph Lauren Corporation       |      1 | 2026-11-04 |            |            |
+| 198 | UNP      | Union Pacific Corporation      |      1 | 2026-11-04 |            |            |
+| 199 | CCI      | Crown Castle Inc.              |      1 | 2026-11-04 |            |            |
+| 200 | BF-B     | Brown Forman Inc               |      1 | 2026-11-04 |            |            |
+| 201 | ABNB     | Airbnb, Inc.                   |      1 | 2026-11-06 |            |            |
+| 202 | STE      | STERIS plc (Ireland)           |      1 | 2026-11-13 |            |            |
+| 203 | ZBH      | Zimmer Biomet Holdings, Inc.   |      1 | 2026-11-27 |            |            |
+| 204 | EL       | Estee Lauder Companies, Inc. ( |      1 | 2026-12-02 |            |            |
+| 205 | TDY      | Teledyne Technologies Incorpor |      1 | 2026-12-03 |            |            |
+| 206 | CMG      | Chipotle Mexican Grill, Inc.   |      1 | 2026-12-09 |            |            |

@@ -1,21 +1,21 @@
 S&P 500 Momentum Tracker - High History
-Generated: 2026-12-18 00:07:43 UTC
+Generated: 2026-12-19 00:07:05 UTC
 ==========================================================================================
 
 Stocks ranked by number of times hitting 52-Week High or All-Time High
 Higher hits = stronger momentum
 
-Total unique stocks tracked: 206
+Total unique stocks tracked: 207
 🚀 High momentum (3+ hits): 161
-📈 Building momentum (2 hits): 18
+📈 Building momentum (2 hits): 19
 ✨ New breakouts (1 hit): 27
 
 |   # | Ticker   | Name                           |   Hits | Last Hit   | 2nd Last   | 3rd Last   |
 |-----|----------|--------------------------------|--------|------------|------------|------------|
 |   1 | TECH     | Bio-Techne Corp                |     57 | 2026-12-02 | 2026-12-01 | 2026-11-30 |
-|   2 | EXPD     | Expeditors International of Wa |     34 | 2026-12-08 | 2026-12-07 | 2026-12-04 |
-|   3 | DGX      | Quest Diagnostics Incorporated |     34 | 2026-12-17 | 2026-12-09 | 2026-12-08 |
-|   4 | PTC      | PTC Inc.                       |     31 | 2026-12-17 | 2026-12-16 | 2026-12-15 |
+|   2 | DGX      | Quest Diagnostics Incorporated |     35 | 2026-12-18 | 2026-12-17 | 2026-12-09 |
+|   3 | EXPD     | Expeditors International of Wa |     34 | 2026-12-08 | 2026-12-07 | 2026-12-04 |
+|   4 | PTC      | PTC Inc.                       |     32 | 2026-12-18 | 2026-12-17 | 2026-12-16 |
 |   5 | AWK      | American Water Works Company,  |     30 | 2026-12-14 | 2026-12-11 | 2026-12-10 |
 |   6 | ABBV     | AbbVie Inc.                    |     27 | 2026-11-24 | 2026-11-04 | 2026-10-30 |
 |   7 | BDX      | Becton, Dickinson and Company  |     27 | 2026-12-07 | 2026-11-27 | 2026-11-25 |
@@ -24,9 +24,9 @@ Total unique stocks tracked: 206
 |  10 | LH       | Labcorp Holdings Inc.          |     25 | 2026-12-17 | 2026-12-09 | 2026-12-08 |
 |  11 | TMO      | Thermo Fisher Scientific Inc   |     25 | 2026-12-08 | 2026-11-11 | 2026-11-10 |
 |  12 | BIIB     | Biogen Inc.                    |     23 | 2026-12-03 | 2026-11-24 | 2026-11-23 |
-|  13 | ADP      | Automatic Data Processing, Inc |     23 | 2026-12-09 | 2026-12-08 | 2026-12-04 |
-|  14 | DIS      | Walt Disney Company (The)      |     23 | 2026-12-14 | 2026-12-11 | 2026-12-10 |
-|  15 | WAT      | Waters Corporation             |     22 | 2026-12-17 | 2026-12-04 | 2026-12-03 |
+|  13 | WAT      | Waters Corporation             |     23 | 2026-12-18 | 2026-12-17 | 2026-12-04 |
+|  14 | ADP      | Automatic Data Processing, Inc |     23 | 2026-12-09 | 2026-12-08 | 2026-12-04 |
+|  15 | DIS      | Walt Disney Company (The)      |     23 | 2026-12-14 | 2026-12-11 | 2026-12-10 |
 |  16 | PG       | Procter & Gamble Company (The) |     22 | 2026-12-09 | 2026-12-08 | 2026-12-07 |
 |  17 | VLTO     | Veralto Corp                   |     22 | 2026-12-04 | 2026-12-03 | 2026-12-02 |
 |  18 | COP      | ConocoPhillips                 |     21 | 2026-10-30 | 2026-10-29 | 2026-10-26 |
@@ -85,17 +85,17 @@ Total unique stocks tracked: 206
 |  71 | MAR      | Marriott International         |     12 | 2026-12-08 | 2026-12-07 | 2026-12-03 |
 |  72 | CME      | CME Group Inc.                 |     12 | 2026-12-10 | 2026-12-09 | 2026-12-08 |
 |  73 | SBUX     | Starbucks Corporation          |     11 | 2026-12-02 | 2026-12-01 | 2026-11-30 |
-|  74 | PAYC     | Paycom Software, Inc.          |     11 | 2026-10-23 | 2026-10-22 | 2026-10-21 |
-|  75 | GEN      | Gen Digital Inc.               |     11 | 2026-12-09 | 2026-12-08 | 2026-12-04 |
-|  76 | WST      | West Pharmaceutical Services,  |     11 | 2026-10-29 | 2026-10-28 | 2026-10-27 |
-|  77 | HLT      | Hilton Worldwide Holdings Inc. |     11 | 2026-12-08 | 2026-12-02 | 2026-11-16 |
-|  78 | CDW      | CDW Corporation                |     11 | 2026-11-27 | 2026-11-25 | 2026-11-12 |
-|  79 | MAS      | Masco Corporation              |     11 | 2026-12-04 | 2026-12-03 | 2026-12-02 |
-|  80 | EXR      | Extra Space Storage Inc        |     11 | 2026-12-08 | 2026-12-07 | 2026-12-04 |
-|  81 | MTCH     | Match Group, Inc.              |     10 | 2026-10-22 | 2026-10-21 | 2026-10-20 |
-|  82 | MET      | MetLife, Inc.                  |     10 | 2026-11-04 | 2026-10-22 | 2026-10-21 |
-|  83 | MRNA     | Moderna, Inc.                  |     10 | 2026-11-04 | 2026-10-21 | 2026-10-20 |
-|  84 | VZ       | Verizon Communications Inc.    |     10 | 2026-09-15 | 2026-09-14 | 2026-09-11 |
+|  74 | VZ       | Verizon Communications Inc.    |     11 | 2026-12-18 | 2026-09-15 | 2026-09-14 |
+|  75 | PAYC     | Paycom Software, Inc.          |     11 | 2026-10-23 | 2026-10-22 | 2026-10-21 |
+|  76 | GEN      | Gen Digital Inc.               |     11 | 2026-12-09 | 2026-12-08 | 2026-12-04 |
+|  77 | WST      | West Pharmaceutical Services,  |     11 | 2026-10-29 | 2026-10-28 | 2026-10-27 |
+|  78 | HLT      | Hilton Worldwide Holdings Inc. |     11 | 2026-12-08 | 2026-12-02 | 2026-11-16 |
+|  79 | CDW      | CDW Corporation                |     11 | 2026-11-27 | 2026-11-25 | 2026-11-12 |
+|  80 | MAS      | Masco Corporation              |     11 | 2026-12-04 | 2026-12-03 | 2026-12-02 |
+|  81 | EXR      | Extra Space Storage Inc        |     11 | 2026-12-08 | 2026-12-07 | 2026-12-04 |
+|  82 | MTCH     | Match Group, Inc.              |     10 | 2026-10-22 | 2026-10-21 | 2026-10-20 |
+|  83 | MET      | MetLife, Inc.                  |     10 | 2026-11-04 | 2026-10-22 | 2026-10-21 |
+|  84 | MRNA     | Moderna, Inc.                  |     10 | 2026-11-04 | 2026-10-21 | 2026-10-20 |
 |  85 | MO       | Altria Group, Inc.             |     10 | 2026-12-08 | 2026-12-07 | 2026-12-04 |
 |  86 | SPG      | Simon Property Group, Inc.     |     10 | 2026-12-04 | 2026-11-30 | 2026-11-27 |
 |  87 | XEL      | Xcel Energy Inc.               |     10 | 2026-12-04 | 2026-12-03 | 2026-12-02 |
@@ -109,17 +109,17 @@ Total unique stocks tracked: 206
 |  95 | CTAS     | Cintas Corporation             |      9 | 2026-11-27 | 2026-11-04 | 2026-11-03 |
 |  96 | TRGP     | Targa Resources, Inc.          |      9 | 2026-12-09 | 2026-12-08 | 2026-12-04 |
 |  97 | DD       | DuPont de Nemours, Inc.        |      9 | 2026-12-09 | 2026-12-04 | 2026-12-03 |
-|  98 | DELL     | Dell Technologies Inc.         |      8 | 2026-10-09 | 2026-09-17 | 2026-09-16 |
-|  99 | AMD      | Advanced Micro Devices, Inc.   |      8 | 2026-10-07 | 2026-10-06 | 2026-10-02 |
-| 100 | JNJ      | Johnson & Johnson              |      8 | 2026-11-13 | 2026-11-12 | 2026-11-11 |
-| 101 | NDSN     | Nordson Corporation            |      8 | 2026-12-04 | 2026-12-03 | 2026-12-02 |
-| 102 | ZBRA     | Zebra Technologies Corporation |      8 | 2026-10-23 | 2026-10-21 | 2026-10-20 |
-| 103 | ELV      | Elevance Health, Inc.          |      8 | 2026-11-16 | 2026-10-22 | 2026-10-21 |
-| 104 | WSM      | Williams-Sonoma, Inc.          |      8 | 2026-11-04 | 2026-11-02 | 2026-10-29 |
-| 105 | MDLZ     | Mondelez International, Inc.   |      8 | 2026-11-27 | 2026-11-25 | 2026-11-16 |
-| 106 | BLK      | BlackRock, Inc.                |      8 | 2026-11-13 | 2026-11-11 | 2026-11-10 |
-| 107 | AJG      | Arthur J. Gallagher & Co.      |      8 | 2026-12-04 | 2026-11-30 | 2026-11-27 |
-| 108 | WELL     | Welltower Inc.                 |      8 | 2026-12-17 | 2026-12-16 | 2026-12-14 |
+|  98 | WELL     | Welltower Inc.                 |      9 | 2026-12-18 | 2026-12-17 | 2026-12-16 |
+|  99 | DELL     | Dell Technologies Inc.         |      8 | 2026-10-09 | 2026-09-17 | 2026-09-16 |
+| 100 | AMD      | Advanced Micro Devices, Inc.   |      8 | 2026-10-07 | 2026-10-06 | 2026-10-02 |
+| 101 | JNJ      | Johnson & Johnson              |      8 | 2026-11-13 | 2026-11-12 | 2026-11-11 |
+| 102 | NDSN     | Nordson Corporation            |      8 | 2026-12-04 | 2026-12-03 | 2026-12-02 |
+| 103 | ZBRA     | Zebra Technologies Corporation |      8 | 2026-10-23 | 2026-10-21 | 2026-10-20 |
+| 104 | ELV      | Elevance Health, Inc.          |      8 | 2026-11-16 | 2026-10-22 | 2026-10-21 |
+| 105 | WSM      | Williams-Sonoma, Inc.          |      8 | 2026-11-04 | 2026-11-02 | 2026-10-29 |
+| 106 | MDLZ     | Mondelez International, Inc.   |      8 | 2026-11-27 | 2026-11-25 | 2026-11-16 |
+| 107 | BLK      | BlackRock, Inc.                |      8 | 2026-11-13 | 2026-11-11 | 2026-11-10 |
+| 108 | AJG      | Arthur J. Gallagher & Co.      |      8 | 2026-12-04 | 2026-11-30 | 2026-11-27 |
 | 109 | PANW     | Palo Alto Networks, Inc.       |      7 | 2026-12-04 | 2026-10-06 | 2026-10-05 |
 | 110 | VRTX     | Vertex Pharmaceuticals Incorpo |      7 | 2026-11-25 | 2026-11-24 | 2026-10-30 |
 | 111 | DVN      | Devon Energy Corporation       |      7 | 2026-10-30 | 2026-10-29 | 2026-10-28 |
@@ -138,13 +138,13 @@ Total unique stocks tracked: 206
 | 124 | WRB      | W.R. Berkley Corporation       |      6 | 2026-11-27 | 2026-11-25 | 2026-11-24 |
 | 125 | STT      | State Street Corporation       |      5 | 2026-09-11 | 2026-09-04 | 2026-09-03 |
 | 126 | KEYS     | Keysight Technologies Inc.     |      5 | 2026-10-09 | 2026-10-06 | 2026-10-05 |
-| 127 | PM       | Philip Morris International In |      5 | 2026-11-04 | 2026-10-30 | 2026-10-29 |
-| 128 | KVUE     | Kenvue Inc.                    |      5 | 2026-10-29 | 2026-10-26 | 2026-10-23 |
-| 129 | CL       | Colgate-Palmolive Company      |      5 | 2026-11-16 | 2026-11-13 | 2026-11-04 |
-| 130 | UPS      | United Parcel Service, Inc.    |      5 | 2026-12-04 | 2026-12-03 | 2026-12-02 |
-| 131 | SOLV     | Solventum Corporation          |      4 | 2026-09-03 | 2026-08-31 | 2026-08-28 |
-| 132 | HPE      | Hewlett Packard Enterprise Com |      4 | 2026-10-09 | 2026-10-07 | 2026-10-06 |
-| 133 | ANET     | Arista Networks, Inc.          |      4 | 2026-12-17 | 2026-10-09 | 2026-10-07 |
+| 127 | ANET     | Arista Networks, Inc.          |      5 | 2026-12-18 | 2026-12-17 | 2026-10-09 |
+| 128 | PM       | Philip Morris International In |      5 | 2026-11-04 | 2026-10-30 | 2026-10-29 |
+| 129 | KVUE     | Kenvue Inc.                    |      5 | 2026-10-29 | 2026-10-26 | 2026-10-23 |
+| 130 | CL       | Colgate-Palmolive Company      |      5 | 2026-11-16 | 2026-11-13 | 2026-11-04 |
+| 131 | UPS      | United Parcel Service, Inc.    |      5 | 2026-12-04 | 2026-12-03 | 2026-12-02 |
+| 132 | SOLV     | Solventum Corporation          |      4 | 2026-09-03 | 2026-08-31 | 2026-08-28 |
+| 133 | HPE      | Hewlett Packard Enterprise Com |      4 | 2026-10-09 | 2026-10-07 | 2026-10-06 |
 | 134 | EBAY     | eBay Inc.                      |      4 | 2026-11-04 | 2026-10-21 | 2026-10-15 |
 | 135 | FDS      | FactSet Research Systems Inc.  |      4 | 2026-11-04 | 2026-11-02 | 2026-10-22 |
 | 136 | ROP      | Roper Technologies, Inc.       |      4 | 2026-11-04 | 2026-11-02 | 2026-10-30 |
@@ -173,29 +173,29 @@ Total unique stocks tracked: 206
 | 159 | WAB      | Westinghouse Air Brake Technol |      3 | 2026-12-03 | 2026-11-11 | 2026-11-10 |
 | 160 | SO       | Southern Company (The)         |      3 | 2026-12-04 | 2026-12-03 | 2026-12-02 |
 | 161 | IDXX     | IDEXX Laboratories, Inc.       |      3 | 2026-12-09 | 2026-12-08 | 2026-12-04 |
-| 162 | IVZ      | Invesco Ltd                    |      2 | 2026-09-04 | 2026-08-27 |            |
-| 163 | APH      | Amphenol Corporation           |      2 | 2026-10-06 | 2026-09-02 |            |
-| 164 | HSIC     | Henry Schein, Inc.             |      2 | 2026-09-03 | 2026-09-02 |            |
-| 165 | BMY      | Bristol-Myers Squibb Company   |      2 | 2026-09-03 | 2026-09-02 |            |
-| 166 | RJF      | Raymond James Financial, Inc.  |      2 | 2026-09-03 | 2026-08-28 |            |
-| 167 | DXCM     | DexCom, Inc.                   |      2 | 2026-08-31 | 2026-08-28 |            |
-| 168 | NWSA     | News Corporation               |      2 | 2026-10-22 | 2026-08-27 |            |
-| 169 | PLTR     | Palantir Technologies Inc.     |      2 | 2026-10-12 | 2026-10-09 |            |
-| 170 | NUE      | Nucor Corporation              |      2 | 2026-10-30 | 2026-10-29 |            |
-| 171 | GM       | General Motors Company         |      2 | 2026-11-04 | 2026-11-02 |            |
-| 172 | MMM      | 3M Company                     |      2 | 2026-12-09 | 2026-11-04 |            |
-| 173 | MDT      | Medtronic plc.                 |      2 | 2026-11-05 | 2026-11-04 |            |
-| 174 | XYZ      | Block, Inc.                    |      2 | 2026-11-09 | 2026-11-04 |            |
-| 175 | DLTR     | Dollar Tree, Inc.              |      2 | 2026-11-24 | 2026-11-04 |            |
-| 176 | AVY      | Avery Dennison Corporation     |      2 | 2026-11-27 | 2026-11-04 |            |
-| 177 | WMT      | Walmart Inc.                   |      2 | 2026-11-27 | 2026-11-24 |            |
-| 178 | AES      | The AES Corporation            |      2 | 2026-12-04 | 2026-12-03 |            |
-| 179 | TKO      | TKO Group Holdings, Inc.       |      2 | 2026-12-16 | 2026-12-15 |            |
-| 180 | PFG      | Principal Financial Group Inc  |      1 | 2026-09-03 |            |            |
-| 181 | IBKR     | Interactive Brokers Group, Inc |      1 | 2026-08-31 |            |            |
-| 182 | SLB      | SLB Limited                    |      1 | 2026-08-31 |            |            |
-| 183 | OKE      | ONEOK, Inc.                    |      1 | 2026-08-31 |            |            |
-| 184 | CPAY     | Corpay, Inc.                   |      1 | 2026-09-03 |            |            |
+| 162 | CPAY     | Corpay, Inc.                   |      2 | 2026-12-18 | 2026-09-03 |            |
+| 163 | IVZ      | Invesco Ltd                    |      2 | 2026-09-04 | 2026-08-27 |            |
+| 164 | APH      | Amphenol Corporation           |      2 | 2026-10-06 | 2026-09-02 |            |
+| 165 | HSIC     | Henry Schein, Inc.             |      2 | 2026-09-03 | 2026-09-02 |            |
+| 166 | BMY      | Bristol-Myers Squibb Company   |      2 | 2026-09-03 | 2026-09-02 |            |
+| 167 | RJF      | Raymond James Financial, Inc.  |      2 | 2026-09-03 | 2026-08-28 |            |
+| 168 | DXCM     | DexCom, Inc.                   |      2 | 2026-08-31 | 2026-08-28 |            |
+| 169 | NWSA     | News Corporation               |      2 | 2026-10-22 | 2026-08-27 |            |
+| 170 | PLTR     | Palantir Technologies Inc.     |      2 | 2026-10-12 | 2026-10-09 |            |
+| 171 | NUE      | Nucor Corporation              |      2 | 2026-10-30 | 2026-10-29 |            |
+| 172 | GM       | General Motors Company         |      2 | 2026-11-04 | 2026-11-02 |            |
+| 173 | MMM      | 3M Company                     |      2 | 2026-12-09 | 2026-11-04 |            |
+| 174 | MDT      | Medtronic plc.                 |      2 | 2026-11-05 | 2026-11-04 |            |
+| 175 | XYZ      | Block, Inc.                    |      2 | 2026-11-09 | 2026-11-04 |            |
+| 176 | DLTR     | Dollar Tree, Inc.              |      2 | 2026-11-24 | 2026-11-04 |            |
+| 177 | AVY      | Avery Dennison Corporation     |      2 | 2026-11-27 | 2026-11-04 |            |
+| 178 | WMT      | Walmart Inc.                   |      2 | 2026-11-27 | 2026-11-24 |            |
+| 179 | AES      | The AES Corporation            |      2 | 2026-12-04 | 2026-12-03 |            |
+| 180 | TKO      | TKO Group Holdings, Inc.       |      2 | 2026-12-16 | 2026-12-15 |            |
+| 181 | PFG      | Principal Financial Group Inc  |      1 | 2026-09-03 |            |            |
+| 182 | IBKR     | Interactive Brokers Group, Inc |      1 | 2026-08-31 |            |            |
+| 183 | SLB      | SLB Limited                    |      1 | 2026-08-31 |            |            |
+| 184 | OKE      | ONEOK, Inc.                    |      1 | 2026-08-31 |            |            |
 | 185 | JPM      | JP Morgan Chase & Co.          |      1 | 2026-09-03 |            |            |
 | 186 | CTVA     | Corteva, Inc.                  |      1 | 2026-09-02 |            |            |
 | 187 | AMP      | Ameriprise Financial, Inc.     |      1 | 2026-09-03 |            |            |
@@ -218,3 +218,4 @@ Total unique stocks tracked: 206
 | 204 | EL       | Estee Lauder Companies, Inc. ( |      1 | 2026-12-02 |            |            |
 | 205 | TDY      | Teledyne Technologies Incorpor |      1 | 2026-12-03 |            |            |
 | 206 | CMG      | Chipotle Mexican Grill, Inc.   |      1 | 2026-12-09 |            |            |
+| 207 | CSCO     | Cisco Systems, Inc.            |      1 | 2026-12-18 |            |            |
